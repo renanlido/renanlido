@@ -9,6 +9,16 @@
 
 - 📫 How to reach me **renanlido@yahoo.com.br**
 
+<!-- blog:start -->
+## Latest articles
+
+- [How to program a PLC with AI in Siemens TIA Portal](https://www.renanlido.me/en/blog/ia-clp-tia-portal) · [PT-BR](https://www.renanlido.me/blog/ia-clp-tia-portal)
+- [80,000 tickets, one turnstile, zero second chances](https://www.renanlido.me/en/blog/80-mil-ingressos-uma-catraca) · [PT-BR](https://www.renanlido.me/blog/80-mil-ingressos-uma-catraca)
+- [How ports use OCR and ALPR to read truck plates](https://www.renanlido.me/en/blog/ocr-alpr-pipeline-portuario) · [PT-BR](https://www.renanlido.me/blog/ocr-alpr-pipeline-portuario)
+
+[All articles](https://www.renanlido.me/en/blog) · [RSS](https://www.renanlido.me/en/feed.xml)
+<!-- blog:end -->
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/renanlido" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="renanlido" height="30" width="40" /></a>
