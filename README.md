@@ -12,6 +12,7 @@
 <!-- blog:start -->
 ## Latest articles
 
+- [How Can Non-Deterministic AI Agents Reliably Operate Deterministic Industrial Systems?](https://www.renanlido.me/en/blog/agentes-ia-automacao-industrial-tia-harness) · [PT-BR](https://www.renanlido.me/blog/agentes-ia-automacao-industrial-tia-harness)
 - [How to program a PLC with AI in Siemens TIA Portal](https://www.renanlido.me/en/blog/ia-clp-tia-portal) · [PT-BR](https://www.renanlido.me/blog/ia-clp-tia-portal)
 - [80,000 tickets, one turnstile, zero second chances](https://www.renanlido.me/en/blog/80-mil-ingressos-uma-catraca) · [PT-BR](https://www.renanlido.me/blog/80-mil-ingressos-uma-catraca)
 - [How ports use OCR and ALPR to read truck plates](https://www.renanlido.me/en/blog/ocr-alpr-pipeline-portuario) · [PT-BR](https://www.renanlido.me/blog/ocr-alpr-pipeline-portuario)
